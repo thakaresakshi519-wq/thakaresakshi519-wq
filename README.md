@@ -70,3 +70,5 @@ I am a final-year **Bachelor of Technology (B.Tech) student in Electronics and T
   <img src="https://github-readme-stats.vercel.app/api?username=thakaresakshi519-wq&show_icons=true&theme=dark" alt="Sakshi's GitHub Stats" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thakaresakshi519-wq&layout=compact&theme=dark" alt="Top Langs" height="150" />
 </p>
+
+<!-- Profile README: Sakshi Thakare -->
